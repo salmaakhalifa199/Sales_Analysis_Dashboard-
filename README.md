@@ -54,8 +54,6 @@ The dashboard was built in Power BI Desktop, including:
 - Compared actual sales with forecasted budgets
 - Created a tool for management to monitor KPIs interactively
 
-## 🙋‍♀️ About Me
-I'm building this project as part of my **career path to become a Data Analyst**. It reflects my hands-on skills in working with relational databases, transforming messy data into useful insights, and visualizing them effectively for business decision-making.
 
 ## 🚀 How to Use
 1. Clone this repo or download the files
@@ -63,6 +61,3 @@ I'm building this project as part of my **career path to become a Data Analyst**
 3. Open `Sales_Dashboard.pbix` with Power BI Desktop
 4. Explore and interact with the dashboard
 
-## 📬 Contact
-- 📫 Email: nguyenthithimaihuong@gmail.com
-⭐ *If you find this project helpful or inspiring, feel free to fork, share, or connect with me!*
